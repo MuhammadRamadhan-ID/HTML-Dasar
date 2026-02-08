@@ -1,0 +1,29 @@
+<!-- 
+// Picture
+- Selain untuk menampilkan gambar menggunakan tag img, di HTML juga bisa menggunakan tag picture untuk menampilkan gambar.
+- Salah satu keuntungan menggunakan tag picture adalah, kita bisa menggunakan beberapa lokasi gambar, dan bisa diatur sesuai dengan ukuran layar. 
+
+// Picture Content
+- Tag img adalah void element, sedangkan tag picture bukan.
+- Di dalam tag picture, kita bisa menambahkan tag source yang berisi lokasi gambar, dan tag img sebagai default gambar ketika semua kondisi tag source tidak terpenuhi.
+
+// Media Attribute
+- Atribut media di tag source berisikan media query css.
+- Detailnya akan kita bahas nanti di kelas css.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture</title>
+</head>
+<body>
+    <h1>Belajar Picture</h1>
+    <picture>
+        <source media="(max-width: 600px)" srcset="image/nodejs.jpg">
+        <img src="image/js.jpg" alt="js-logo">
+    </picture>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!-- 
+// Table
+- Saat membuat halaman web, kita sering membuat tabel.
+- Di HTML, kita juga bisa membuat tabel.
+- Ada banyak sekali tag yang digunakan untuk membuat table. 
+
+// Table Tag
+- Tag table, digunakan untuk membuat tabel
+- Tag tr untuk membuat row / baris
+- Tag th untuk membuat kolom header table
+- Tag td untuk membuat kolom isi table
+- Tag caption untuk keterangan table
+-  Tag thead, untuk grup header table
+- Tag tbody, untuk grup isi table
+- Tag tfoot, untuk grup footer table.
+
+// Colgroup
+- Kadang kita ingin memberi style untuk kolom, jika dilakukan satu-satu, maka akan menyulitkan.
+- Kita bisa menggunakan tag colgroup untuk membuat group kolom, dan tag col untuk tiap kolomnya.
+- Jika kita ingin menambahkan style ke lebih dari satu kolom dengan style yang sama, kita bisa gunakan atribut span = jumlah pada tag col
+
+// Colspan dan Rowspan
+- Saat kita membuat tabel, kadang kita ingin menggabungkan beberapa kolom atau beberapa baris, sehingga terlihat menjadi satu kolom.
+- Pada kasus itu, kita bisa menggunakan atribut colspan untuk menggabungkan beberapa kolom dalam satu baris yang sama.
+- Atau menggunakan atribut rowspan untuk menggabungkan beberapa kolom dibaris yang berbeda.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <h1>Belajar Table</h1>
+  <table border="1px" cellpadding="10px" cellspacing="0">
+    <colgroup>
+        <col span="1" style="background-color: lightblue;">
+        <col span="2" style="background-color: chartreuse;">
+    </colgroup>
+    <thead>
+        <tr>
+            <th>Bahasa</th>
+            <th>Kegunaan</th>
+            <th>Framework</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>HTML</td>
+            <td colspan="2" style="text-align: center;">Kerangka Website</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Mempercantik Website</td>
+            <td>Bootstrap / Tailwind</td>
+        </tr>
+        <tr>
+            <td>Javascript</td>
+            <td>Interaksi Website</td>
+            <td>React / Vue / Svelte</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+             <th colspan="3">3 bahasa wajib Website</th>
+        </tr>
+    </tfoot>
+  </table>
+</body>
+</html>

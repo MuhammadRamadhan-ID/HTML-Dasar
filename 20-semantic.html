@@ -1,0 +1,149 @@
+<!-- 
+// Semantic
+- Semantic element adalah element yang memiliki arti.
+- Sebelum HTML 5, setiap kita ingin membuat layout di HTML, kita biasanya hanya menggunakan tag div dan span, hal ini kadang tidak memiliki arti.
+- Di HTML 5, terdapat tag-tag seperti div dan span, namun lebih memiliki arti.
+- Oleh karena itu, kita direkomendasikan menggunakan semantic tag agar kode HTML yang kita buat lebih mudah untuk dibaca dan dimengerti. 
+
+// Semantic Tag
+- Tag article, untuk konten artikel
+- Tag aside, untuk bagian samping konten.
+- Tag figure, untuk konten ilustrasi, diagram, foto, dan lain-lain
+- Tag figurecaption, untuk keterangan tag figure.
+- Tag footer, untuk bagian footer dokumen.
+- Tag header, untuk bagian header dokumen
+- Tag main, untuk konten utama dokumen.
+- Tag mark, untuk bagian yang ditandai atau dihighlight
+- Tag nav, untuk bagian navigasi link
+- Tag section, untuk section dokumen
+- Tag details, untuk bagian yang lebih detail yang bisa pengguna lihat.
+- Tag summary, untuk heading untuk tag details.
+- Tag time, untuk konten waktu/tanggal
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            box-sizing: border-box;
+            background-color: lightblue;
+        }
+        header h1, nav ul li a{
+            color: white;
+        }
+        header h1{
+            font-size: 2.5vmax;
+        }
+        nav ul {
+            display: flex;
+            justify-content: space-evenly;
+            width: 20vmax;
+        }
+        nav ul li{
+            list-style-type: none;
+        }
+        nav ul li a{
+            text-decoration: none;
+            font-size: 1.5vmax;
+        }
+        main {
+            display: flex;
+            gap: 20px;
+            /* padding: 20px; */
+            padding: 20px 0;
+            box-sizing: border-box;
+            /* margin-right: 20px; */
+        }
+        .section1{
+            background-color: aquamarine;
+            padding: 0 10px;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        .section2{
+            background-color: lightgreen;
+            padding: 0 10px;
+            border-radius: 6px;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+
+        footer{
+            background-color: gray;
+            padding: 10px;
+        }
+        footer p{
+            text-align: center;
+            color: white;
+        }
+        @media screen and (max-width:600px) {
+            main{
+                display: flex;
+                flex-wrap: wrap;
+            }
+            .section1, .section2{
+                width: 100%;
+            }
+            .section2{
+                order: 1;
+            }
+            .section1{
+                order: 2;
+            }
+        }
+        
+        @media screen and (max-width:420px) {
+            header{
+                display: flex;
+                justify-content: center;
+                height:200px;
+                flex-direction: column;
+            }
+    
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Judul</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">FAQS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section1">
+            <article>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta nihil ea eligendi recusandae explicabo molestias sequi, expedita earum culpa optio velit, voluptatem corporis inventore maiores enim ex saepe quia commodi vitae quibusdam. Perferendis fugiat quasi aliquam! Sed aspernatur sit dolorum atque impedit modi reiciendis. Ipsam atque ipsa odio veritatis perspiciatis.
+                </p>
+            </article>
+        </section>
+
+        <section class="section2">
+            <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum alias odio eligendi doloremque natus suscipit perspiciatis consequuntur possimus inventore ducimus.</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>Powered by Muhammad Ramadhan <time datetime="2026">2026</time></p>
+    </footer>
+</body>
+</html>

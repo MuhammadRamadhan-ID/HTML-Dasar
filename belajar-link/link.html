@@ -1,0 +1,50 @@
+<!-- 
+// Link
+- Saat membuat web, biasanya kita akan membuat banyak sekali halaman HTML.
+- Untuk berpindah dari satu halaman ke halaman lain, kita biasanya jarang melakukannya secara manual dengan cara mengetikkannya di search bar web browser.
+- HTML memiliki fitur link (tautan), dimana kita bisa meng-klik link tersebut, dan berpindah ke halaman HTML lain.
+- Link tidak harus dalam bentuk Text, Link juga bisa dalam bentuk gambar misalnya (yang akan kita bahas di materi image) 
+
+// Tag a
+- Untuk membuat link di html, kita bisa menggunakan tag a.
+- Isi konten tag a adalah isi dari tampilan link, bisa text atau yang lainnya.
+- Tag a memiliki attribute href, yang berisi lokal tujuan link tersebut.
+- Tag a juga memiliki attribute target, yang digunakan sebagai target jendela web browser, kita bisa gunakan nilai:
+- target="_self", artinya halaman akan ditampilkan di halaman yang sama, ini adalah bawaan default.
+- target ="_blank", aertinya halaman akan ditampilkan di jendela baru browser.
+- Tag a juga memiliki attribute title, untuk menuliskan judul yang keluar ketika mouse berada di atas link tersebut.
+
+// Absolute URL
+- Saat kita menulis halaman tujuan dari href di link, kita bisa menggunakan absolute URL.
+- Absolute URL merupakan alamat lengkap sebuah tujuan Link.
+- Dalam absolute URL, kita wajib menuliskan seluruh detail domain dan halaman yang dituju, misal:
+- https://youtube.com/ProgrammerZamanNow
+- Kelebihan menggunakan Absolute URL adalah, kita bisa membuat Link menuju domain berbeda dengan website yang kita buat.
+
+// Relative URL
+- Relative URL adalah lokasi href dimana tetap menggunakan domain website saat ini.
+- Relative URL memiliki dua format, bisa diawali dengan / atau tidak diawali dengan /
+- Misal sekarang kita berada di halaman http://127.0.0.1/belajar-link/index.html, lalu kita memiliki link sebagai berikut:
+- hello.html, artinya kita akan menuju ke http://127.0.0.1/belajar-link/hello.html
+- /hello.html, artinya akan menuju ke http://127.0.0.1/hello.html
+- pzn/hello.html, artinya akan menuju ke http://127.0.0.1/belajar-link/pzn/hello.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link</title>
+</head>
+<body>
+    <!-- Absolute URL -->
+    <ul>
+        <li><a href="http://youtube.com/ProgrammerZamanNow" target="_blank" title="Youtube PZN" rel="noopener noreferrer">Youtube PZN</a></li>
+    </ul>
+
+    <!-- Relative URL -->
+    <ul>
+        <li><a href="/index.html" title="Beranda">Beranda</a></li>
+    </ul>
+</body>
+</html>
